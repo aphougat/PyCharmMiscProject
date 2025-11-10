@@ -1,0 +1,17 @@
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Image (1).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Image (2).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Image.jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Media (1).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Media (2).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Media (3).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/Media.jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/image (27).png
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/new_barcode.png
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (1).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (2).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (3).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (4).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (5).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (6).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image (7).jpg
+/Users/I325571/PyCharmMiscProject/tyre_obb/data/images/train/shared image.jpg

@@ -1,0 +1,5 @@
+names:
+  0: barcode
+path: .
+train: /Users/I325571/PyCharmMiscProject/tyre_obb/train.txt
+val:  /Users/I325571/PyCharmMiscProject/tyre_obb/train.txt
