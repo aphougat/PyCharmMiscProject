@@ -50,6 +50,6 @@ typing_extensions==4.15.0
 tzdata==2025.2
 ultralytics==8.3.5
 ultralytics-thop==2.0.17
-urllib3==2.5.0
+urllib3==2.6.0
 uvicorn[standard]==0.30.6
 zipp==3.23.0
